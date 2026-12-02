@@ -52,7 +52,7 @@ These are optional. Paste one into Vencord's Quick CSS.
 - Hidden or quieted: Shop, Quests, the server banner, and the gift, GIF,
   sticker and Apps buttons in the composer. GIFs and stickers are still tabs
   in the emoji picker.
-- The server rail is muted until you hover it or a server is unread.
+- Focus mode: The Show/Hide Member List button now enables/disables focus mode, removing both side elements from the UI.
 
 ## When Discord updates
 
