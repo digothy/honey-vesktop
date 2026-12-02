@@ -481,7 +481,42 @@ ul[aria-label="Channels"] > div:empty:first-child[style*="height"] { display: no
 .buttons_2x8-Qn [aria-label="Open sticker picker"],
 .buttons_2x8-Qn [aria-label="Apps"] { display: none !important; }
 
-/* help is in the menus (window buttons stay; snippets/hide-window-buttons.css hides them for tiling WMs) */
+/* minimise / maximise / close are hidden */
+.winButtons_3zSH5d, .winButtonsWithDivider_3zSH5d::before { display: none !important; }
+
+/* focus button: the member list button in the channel header. Hiding the
+   member list also hides the server rail, channel list and user panel;
+   showing it brings them all back. Discord remembers the setting. */
+body:has(.toolbar_ybUK7Z [aria-label="Show Member List"]) .sidebar_pog62O { display: none !important; }
+body:has(.toolbar_ybUK7Z [aria-label="Show Member List"]) .page_pog62O.page_pog62O { margin-inline-start: 8px !important; }
+
+/* its icon: corner brackets round a square, hollow when off, solid when on */
+.toolbar_ybUK7Z :is([aria-label="Show Member List"], [aria-label="Hide Member List"]) svg { display: none !important; }
+.toolbar_ybUK7Z :is([aria-label="Show Member List"], [aria-label="Hide Member List"])::before {
+  content: "";
+  display: block;
+  width: 18px; height: 18px;
+  background: currentColor;
+  color: var(--h-muted);
+  -webkit-mask: var(--h-focus-icon) center / contain no-repeat;
+  mask: var(--h-focus-icon) center / contain no-repeat;
+}
+.toolbar_ybUK7Z :is([aria-label="Show Member List"], [aria-label="Hide Member List"]):hover::before { color: var(--h-bright); }
+.toolbar_ybUK7Z [aria-label="Hide Member List"] { --h-focus-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M2.75 7V2.75H7M13 2.75h4.25V7M17.25 13v4.25H13M7 17.25H2.75V13'/%3E%3Cpath d='M7.25 7.25h5.5v5.5h-5.5z'/%3E%3C/svg%3E"); }
+.toolbar_ybUK7Z [aria-label="Show Member List"] { --h-focus-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='1.5'%3E%3Cpath d='M2.75 7V2.75H7M13 2.75h4.25V7M17.25 13v4.25H13M7 17.25H2.75V13'/%3E%3Cpath d='M6.5 6.5h7v7h-7z' fill='black' stroke='none'/%3E%3C/svg%3E"); }
+.toolbar_ybUK7Z [aria-label="Show Member List"]::before { color: var(--h-bright); }
+
+/* its tooltip names the current state: On while the sidebars are hidden.
+   CSS can only replace the visible text; screen readers still hear Discord's member list label. */
+body:has(.toolbar_ybUK7Z [aria-label="Hide Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"],
+body:has(.toolbar_ybUK7Z [aria-label="Show Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"] { font-size: 0 !important; }
+/* Discord wraps its label in a child element with its own size: drop it */
+body:has(.toolbar_ybUK7Z [aria-label="Hide Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"] > *,
+body:has(.toolbar_ybUK7Z [aria-label="Show Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"] > * { display: none !important; }
+body:has(.toolbar_ybUK7Z [aria-label="Hide Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"]::after { content: "Focus Mode Off"; font-size: 14px; white-space: nowrap; }
+body:has(.toolbar_ybUK7Z [aria-label="Show Member List"]:is(:hover, :focus-visible)) [class*="tooltipContent_"]::after { content: "Focus Mode On"; font-size: 14px; white-space: nowrap; }
+
+/* help is in the menus */
 .trailing_3zSH5d [aria-label="Help"] { display: none !important; }
 
 /* ── Names as text: no avatars, no role colours, no decorations ──────── */

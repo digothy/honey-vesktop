@@ -1,6 +1,0 @@
-/* Honey · focus mode. Everything but the conversation goes: the server
-   rail, the channel list, the user panel (one sidebar) and the member list.
-   Paste into Vencord's Quick CSS; delete it to bring them back.
-   Discord's own Ctrl+Shift+M / Ctrl+Shift+D still mute and deafen. */
-.sidebar_pog62O, .membersWrap_86es0b { display: none !important; }
-.page_pog62O.page_pog62O { margin-inline-start: 8px !important; }

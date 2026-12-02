@@ -38,14 +38,15 @@ Quick CSS.
 
 These are optional. Paste one into Vencord's Quick CSS.
 
-- `snippets/focus-mode.css`: hides the server rail, channel list, user panel
-  and member list, leaving only the conversation.
-- `snippets/hide-window-buttons.css`: hides minimise/maximise/close, for
-  tiling window managers.
 - `snippets/fonts.css`: sets your own fonts, and the top bar's label.
 
 ## What it changes
 
+- Focus button: in server channels, the member list button also hides the
+  server rail, channel list and user panel, leaving only the conversation.
+  Press it again to bring everything back.
+  It has its own icon, and its tooltip reads "Focus Mode On" while the sidebars are hidden, "Focus Mode Off" otherwise.
+- Minimise, maximise and close buttons are hidden.
 - Colours: all of Discord's greys, plus blurple and the red count pills.
 - Avatars, role colours, avatar decorations and Nitro name effects are hidden.
   Names are plain text.

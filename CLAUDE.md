@@ -16,7 +16,7 @@ don't flow here. Port them by hand.
 - Bump `VERSION` in `build.py` for any release that users should notice.
 - **One look only: Terminal.** The user chose this on 2026-12-02. HONEY's Solid and Veil looks, and its
   look switcher (`honey-vesktop-theme`), are deliberately left out. Don't add them back unless asked.
-- Defaults must suit a stock setup. Anything for an unusual setup (tiling WMs, focus mode) goes in `snippets/`.
+- Defaults must suit a stock setup. Anything for an unusual setup goes in `snippets/`. Exception, by the user's choice: the focus button and hidden window buttons are part of the theme.
 
 ## Test
 **Don't run `build.py --install` on this machine.** It writes `~/.config/vesktop/themes/honey.theme.css`,
