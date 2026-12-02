@@ -14,7 +14,7 @@ Read handoff/SESSION-HANDOFF-2026-12-02.md and continue. This is the first hando
 - README, LICENSE (MIT), CLAUDE.md, .gitignore.
 
 ## Open items
-1. The repo was created **private**. To release it: `gh repo edit digothy/honey-vesktop --visibility public --accept-visibility-change-consequences`. The Online Themes URL in the README only works once it's public.
+1. The repo is **public** (github.com/digothy/honey-vesktop), because the user asked for a general release. The raw Online Themes URL returns 200.
 2. No screenshots yet. Take some on a throwaway server or account (no real conversations), put them in `screenshots/`, and link them from the README.
 3. Not yet tested on a stock setup (no PP fonts, a floating WM). Test on another machine, or copy the file in as `honey-release.theme.css` (see CLAUDE.md).
 4. Optional: tag `v1.0.0` and make a GitHub release with `dist/honey.theme.css` attached.
