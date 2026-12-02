@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+backups/
+# font files are licensed: never commit them
+*.otf
+*.ttf
+*.woff
+*.woff2

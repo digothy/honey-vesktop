@@ -1,0 +1,8 @@
+/* Honey · choose your own type. Paste into Quick CSS and change the names.
+   Defaults: PP Neue Montreal Mono (commercial) → Geist Mono → JetBrains Mono. */
+:root {
+  --honey-font-read: "JetBrains Mono", monospace;     /* messages and interface */
+  --honey-font-display: "Geist Mono", monospace;      /* names, headings, labels */
+  --honey-font-code: "Courier Prime", monospace;      /* code blocks */
+  --honey-label: "H O N E Y   /   ";                  /* the top bar's label */
+}

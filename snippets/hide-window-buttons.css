@@ -1,0 +1,3 @@
+/* Honey · hide Vesktop's minimise / maximise / close buttons.
+   For tiling window managers, where they do nothing. Paste into Quick CSS. */
+.winButtons_3zSH5d, .winButtonsWithDivider_3zSH5d::before { display: none !important; }

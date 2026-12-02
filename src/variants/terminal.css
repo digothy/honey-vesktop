@@ -1,0 +1,64 @@
+/* ── Look: Terminal. Vesktop in the language of a TUI dashboard ──────────
+   One lacquer ground; square boxes in a frame colour, unfilled; each author's name set into the top
+   border of their box like "┌─ CPU ──", the time readout into the border on
+   the right; mono caps labels in smoke, readings bright, honey for accents;
+   the top bar reads "H O N E Y / <place>". Layout,
+   type and behaviour are the main theme's. */
+:root:root:root {
+  --h-sheet: #0D0C0B; --h-solid: #0D0C0B; --h-raised: #11100E;
+  --h-surface-2: #151311; --h-surface-3: #1A1714;
+  --h-border: #665E55; --h-rule: #494037; --h-border-strong: #8A7F73;
+  --h-housing: 1px solid #665E55;
+  --h-housing-fill: transparent;
+  --h-veil-a: 13 12 11;
+}
+/* square corners everywhere the theme drew 3px */
+.theme-dark, .theme-darker, .theme-midnight {
+  --radius-xs: 0px !important; --radius-sm: 0px !important; --radius-md: 0px !important;
+  --radius-lg: 0px !important; --radius-xl: 0px !important; --radius-xxl: 0px !important;
+  --button-border-radius: 0px !important; --button-border-radius-lg: 0px !important;
+}
+.page_pog62O, .sidebarList_pog62O, .guilds_pog62O::before, .panels_pog62O,
+.container_ybUK7Z, .bar_3zSH5d, .membersWrap_86es0b, .channelTextArea_z_gUBg,
+.messageListItem_SY_P2T .groupStart_SY_P2T,
+.messageListItem_SY_P2T .message_SY_P2T,
+.toolbar_ybUK7Z .iconWrapper_ybUK7Z, .search_bWCaDq [class*="searchBar_"],
+:is(.leading_3zSH5d, .trailing_3zSH5d) :is(button, [role="button"]),
+.modeSelected_TNyK-N .link_TNyK-N, .link_TNyK-N,
+.guilds_pog62O foreignObject > *, .childWrapper_JJ-hgR, .circleIconButton_g8YUxD,
+[class*="menu_"][role="menu"], [class*="tooltip_"][role="tooltip"], [role="dialog"][class*="root_"] {
+  border-radius: 0 !important;
+}
+/* message instruments: unfilled boxes, the label strip ruled in the frame colour */
+.messageListItem_SY_P2T .message_SY_P2T { background: transparent !important; }
+.theme-dark .message_SY_P2T.selected_SY_P2T,
+.theme-dark.mouse-mode.full-motion .message_SY_P2T:hover { background: rgb(234 228 218 / .03) !important; }
+.cozy_2i8Bfm .header_2i8Bfm { border-bottom-color: #494037 !important; }
+.channelTextArea_z_gUBg { background: #0D0C0B !important; }
+.page_pog62O { box-shadow: none !important; }
+/* the top bar's label: H O N E Y / <the place> (change it with --honey-label) */
+.title_3zSH5d::before {
+  content: var(--honey-label, "H O N E Y   /   ");
+  color: #C18A43 !important;
+  letter-spacing: 0 !important;
+  white-space: pre;
+}
+/* selection is a frame, as a TUI marks the focused box */
+.modeSelected_TNyK-N .link_TNyK-N { background: transparent !important; box-shadow: inset 0 0 0 1px #8A7F73 !important; }
+
+/* names and times set into the box's top border, as a TUI titles its boxes */
+.messageListItem_SY_P2T .groupStart_SY_P2T { padding-top: 2px !important; }
+.cozy_2i8Bfm.groupStart_SY_P2T .header_2i8Bfm, .groupStart_SY_P2T .header_2i8Bfm {
+  top: -13px !important;
+  margin-bottom: -8px !important;
+  border-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+.messageListItem_SY_P2T .groupStart_SY_P2T .username_2i8Bfm.username_2i8Bfm,
+.messageListItem_SY_P2T .groupStart_SY_P2T .header_2i8Bfm .timestamp_2i8Bfm.timestamp_2i8Bfm {
+  background: #0D0C0B !important;
+  padding: 0 6px !important;
+}
+.messageListItem_SY_P2T .groupStart_SY_P2T .header_2i8Bfm .timestamp_2i8Bfm { inset-inline-end: 6px !important; }
+/* a reply's quoted line sits inside the box, under the titled border */
+.messageListItem_SY_P2T .groupStart_SY_P2T .repliedMessage_2i8Bfm { margin-top: 6px !important; }
