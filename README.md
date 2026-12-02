@@ -71,7 +71,3 @@ build.py               builds dist/honey.theme.css (the generated ramp, plus the
 dist/                  the built theme: commit it, users download it
 snippets/              optional Quick CSS
 ```
-
-## License
-
-MIT

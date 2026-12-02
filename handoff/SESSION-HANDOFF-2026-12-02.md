@@ -11,7 +11,7 @@ Read handoff/SESSION-HANDOFF-2026-12-02.md and continue. This is the first hando
 - `build.py`: standalone. Builds `dist/honey.theme.css`. `--install` copies it to the OS's Vesktop themes folder. On this machine that path collides with HONEY's live file, so don't run it here (see CLAUDE.md).
 - `snippets/`: focus-mode (was HONEY's `layout-collapsed.css`), hide-window-buttons, fonts.
 - The other variants (veil, ember, jewel, ivory, instrument) were left out.
-- README, LICENSE (MIT), CLAUDE.md, .gitignore.
+- README, CLAUDE.md, .gitignore. No license, by the user's choice (2026-12-02).
 
 ## Open items
 1. The repo is **public** (github.com/digothy/honey-vesktop), because the user asked for a general release. The raw Online Themes URL returns 200.
